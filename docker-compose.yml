@@ -1,0 +1,32 @@
+version: '3.8'
+services:
+  # Your GraphRAG Assistant
+  app:
+    build: .
+    ports:
+      - "8000:8000"
+    env_file: .env
+    volumes:
+      - ./data:/app/data
+    depends_on:
+      - neo4j
+
+  # Graph Database
+  neo4j:
+    image: neo4j:5.16.0
+    ports:
+      - "7474:7474" # UI
+      - "7687:7687" # Bolt (Code connection)
+    environment:
+      - NEO4J_AUTH=neo4j/password
+    volumes:
+      - neo4j_data:/data
+
+  # Observability
+  phoenix:
+    image: arize-phoenix:latest
+    ports:
+      - "6006:6006"
+
+volumes:
+  neo4j_data:

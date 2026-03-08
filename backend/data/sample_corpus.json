@@ -1,0 +1,10 @@
+[
+    {
+        "id": "chunk_uuid_1",
+        "text": "Vespa rank-profile: Defines how to score documents. Supports multiple phases and custom functions like bm25(title)."
+    },
+    {
+        "id": "chunk_uuid_2",
+        "text": "HNSW indexing in Vespa: Used for efficient vector search. Configured in the schema under the index attribute."
+    }
+]

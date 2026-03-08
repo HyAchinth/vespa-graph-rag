@@ -1,0 +1,22 @@
+# Web & Server
+fastapi==0.109.0
+uvicorn==0.27.0
+python-multipart==0.0.6
+websockets==12.0
+
+# LLM Frameworks
+langchain==0.1.0
+langchain-openai==0.0.2
+langgraph==0.0.20
+llama-index==0.9.34
+
+# Databases & Retrieval
+pinecone-client==3.0.0
+neo4j==5.16.0
+rank-bm25==0.2.2
+numpy==1.26.3
+
+# Observability & Evaluation
+arize-phoenix==2.2.0
+deepeval==0.20.0
+python-dotenv==1.0.0
